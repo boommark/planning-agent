@@ -2,6 +2,55 @@
 
 > **Read this file at the start of every session to understand the project.**
 
+## 🚀 IMPORTANT: This Machine Has Superpowers!
+
+**This machine is enhanced with enterprise-grade Claude Code capabilities:**
+
+### ✅ Installed & Active (100% Operational)
+
+1. **🧠 Persistent Memory** (claude-mem v9.0.16)
+   - Remembers ALL past sessions across projects
+   - Semantic search with progressive disclosure
+   - Web viewer at http://localhost:37777
+   - MCP tools for intelligent context retrieval
+
+2. **✅ Battle-Tested Workflows** (everything-claude-code v1.2.0)
+   - 15+ specialized agents (planner, tdd-guide, code-reviewer, etc.)
+   - 30+ domain skills (coding standards, patterns, security)
+   - 20+ slash commands (/plan, /tdd, /code-review, /e2e, etc.)
+   - 8 global rules enforcing best practices (ACTIVE NOW!)
+   - Continuous learning v2 (instinct-based pattern learning)
+
+3. **🎨 Design Intelligence** (ui-ux-pro-max v2.0.1)
+   - 67 UI styles (glassmorphism, claymorphism, minimalism, etc.)
+   - 96 color palettes (industry-specific)
+   - 57 font pairings (curated combinations)
+   - 100 industry reasoning rules
+   - AI-powered design system generator (WORKING!)
+
+4. **⚡ Auto-Approval Configured**
+   - Safe commands run immediately (no approval needed!)
+   - Dangerous commands still require confirmation
+   - 150+ commands auto-approved (git, npm, python, docker, etc.)
+
+### 📚 Documentation Library
+
+- **Quick Ref**: `~/.claude/QUICK_REFERENCE.md` (one-page cheat sheet)
+- **Machine Setup**: `~/.claude/MACHINE_SETUP.md` (complete guide)
+- **Integration**: `CLAUDE_CODE_SUPERPOWERS.md` (this repo)
+- **Installation**: `~/INSTALLATION_SUCCESS.md` (verification)
+- **Persistence**: `~/PERSISTENCE_AND_RECOVERY.md` (recovery guide)
+
+### 🛡️ Persistence Guaranteed
+
+- ✅ Bootstrap script: `~/bootstrap-claude-superpowers.sh`
+- ✅ Auto-check on shell startup
+- ✅ Quick recovery: `~/bootstrap-claude-superpowers.sh --repair`
+
+**These capabilities are active for ALL projects on this machine, not just Planning Agent!**
+
+---
+
 ## Quick Start
 
 ```bash
