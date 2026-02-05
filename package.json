@@ -1,0 +1,24 @@
+{
+  "name": "planning-agent",
+  "version": "1.0.0",
+  "description": "AI-powered planning agent for GitHub project analysis and enhancement",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js scan",
+    "recommend": "node src/index.js recommend",
+    "create": "node src/index.js create"
+  },
+  "keywords": ["planning", "github", "ai", "project-management"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^5.3.0",
+    "simple-git": "^3.21.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10"
+  }
+}
